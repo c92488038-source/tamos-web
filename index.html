@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cultura de Tamós</title>
+<style>
+  body, html { 
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+  }
+
+  /* HEADER */
+  header {
+    background-color: #2c3e50; 
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  header h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+  }
+
+  header p {
+    font-size: 1.2em;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  nav button {
+    background: white;
+    border: 1px solid #2c3e50;
+    margin: 5px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+    color: #2c3e50;
+  }
+
+  nav button:hover {
+    background: #2c3e50;
+    color: white;
+  }
+
+  .contenedor {
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  section {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    min-height: 400px;
+    display: none;
+  }
+
+  section.active {
+    display: block;
+  }
+
+  section h2 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #2c3e50;
+  }
+
+  section p {
+    font-size: 1.2em;
+    line-height: 1.7em;
+    margin-bottom: 20px;
+  }
+
+  footer {
+    background-color: #2c3e50; 
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+
+  @media(max-width:600px){
+    header h1 { font-size: 2em; }
+    header p { font-size: 1em; }
+    section h2 { font-size: 1.6em; }
+    section p { font-size: 1em; }
+    nav button { padding: 8px 14px; font-size: 0.95em; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Cultura de Tamós</h1>
+  <p>Conoce la historia y tradiciones de nuestra comunidad</p>
+  <nav>
+    <button onclick="mostrarSeccion('sobre')">Sobre Tamós</button>
+    <button onclick="mostrarSeccion('cultura')">Cultura</button>
+    <button onclick="mostrarSeccion('tradiciones')">Tradiciones</button>
+  </nav>
+</header>
+
+<div class="contenedor">
+  <section id="sobre" class="active">
+    <h2>Sobre Tamós</h2>
+    <p>Tamós es una comunidad con 300 a 400 años de historia, aunque no se conoce una fecha exacta de su fundación. En sus inicios contaba con pocas casas, rodeado de monte y sin servicios básicos como luz eléctrica, agua potable o drenaje.</p>
+    <p>Las personas tenían luz únicamente de velas y caminaban por veredas donde hoy existe una plaza. Para conseguir agua debían ir a lugares lejanos como la carretera o un lugar llamado "el rastro".</p>
+    <p>El transporte era muy limitado; existían dos líneas que venían de Pánuco, conocidas como "las cotorras" y "el correo", junto con otras paradas importantes como "la parada de la abuela", llamada así porque mujeres mayores viajaban diariamente a vender productos a la ciudad de Tampico, Tamaulipas.</p>
+    <p>Con el paso del tiempo, Tamós fue cambiando: llegaron servicios básicos como agua potable y electricidad, se construyeron carreteras y puentes, y mejoraron los medios de transporte. Gracias a todo este proceso, Tamós es un lugar mejor comunicado y con mayores comodidades, reflejando el esfuerzo y adaptación de sus habitantes, pasando de una pequeña comunidad a un lugar con mejores condiciones de vida.</p>
+  </section>
+
+  <section id="cultura" class="inactive">
+    <h2>Cultura</h2>
+    <p>La cultura de Tamós forma parte del amplio mosaico cultural de la región huasteca veracruzana. Se caracteriza por una combinación de tradiciones indígenas, influencias coloniales y prácticas contemporáneas que han evolucionado con el tiempo.</p>
+    <p>Uno de los elementos más representativos es la música tradicional, especialmente el son jarocho, que se interpreta en reuniones comunitarias conocidas como fandangos. En estos eventos se integran la música, el canto improvisado y la danza zapateada sobre tarimas de madera, lo que refuerza la transmisión oral de historias, valores y experiencias colectivas. Los bailes en Tamós son muy representativos y conocidos en la comunidad.</p>
+    <p>En cuanto a las festividades, estas están profundamente vinculadas a la religión católica. Celebraciones como la Semana Santa y el día de la Virgen de Guadalupe son significativas y se celebran con entusiasmo. Durante estas fechas se realizan rituales y actividades comunitarias que combinan elementos religiosos con prácticas culturales locales.</p>
+    <p>Finalmente, la vida comunitaria es un aspecto central. La gente de Tamós se apoya mutuamente en distintos eventos y celebra las tradiciones de manera conjunta, fortaleciendo la identidad cultural de la comunidad.</p>
+  </section>
+
+  <section id="tradiciones" class="inactive">
+    <h2>Tradiciones</h2>
+    <p>Entre las tradiciones de Tamós se destacan los bailes y cantos, los cuales se presentan en reuniones comunitarias donde se mezcla música, improvisación y danza. Estos eventos no solo son una expresión artística, sino también un espacio de convivencia que fortalece la identidad cultural de la comunidad y los ayuda a estar mas unidos.</p>
+    <p>Los festivales religiosos, como la Semana Santa y la celebración de la Virgen de Guadalupe, ocupan un lugar central en la vida de Tamós. Durante estas fechas se realizan rituales y actividades en las que participan todas las familias, combinando elementos religiosos con costumbres de la localidad y esto lo hace toda una tradicion de la comunidad. Estas celebraciones aumentan la sana convivencia y la union social de la comunidad de tamós y transmiten valores y tradiciones de generación en generación.</p>
+    <p>La gastronomía también es parte esencial de las tradiciones. Platillos como tamales, pescados y mariscos preparados con recetas tradicionales se disfrutan en festividades y reuniones familiares. Las recetas se conservan como toda una traidicion, reflejando el vínculo de la comunidad con su entorno y su historia, pues respetan mucho esas recetas y guardan cariño, haciendo que esto sea toda una tradicion en la comunidad.</p>
+    <p>Las tradiciones de Tamós representan un equilibrio entre música, danza, festividades, gastronomía y artesanía, todas ellas mantenidas gracias a la participación activa de la comunidad y su esfuerzo por mantener todas las tradiciones de su localidad y la sana convivencia, al respeto por la historia y la cultura local.</p>
+  </section>
+</div>
+
+<footer>
+  <p>© 2026 Comunidad Tamós - Todos los derechos reservados</p>
+</footer>
+
+<script>
+  function mostrarSeccion(id) {
+    const secciones = document.querySelectorAll('section');
+    secciones.forEach(sec => {
+      if(sec.id === id){
+        sec.classList.add('active');
+        sec.classList.remove('inactive');
+      } else {
+        sec.classList.remove('active');
+        sec.classList.add('inactive');
+      }
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
